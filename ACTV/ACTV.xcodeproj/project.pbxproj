@@ -7,47 +7,290 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		ACTVApp.swift in Sources = {isa = PBXBuildFile; };
-		ContentView.swift in Sources = {isa = PBXBuildFile; };
+		A00001 /* ACTVApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00001 /* ACTVApp.swift */; };
+		A00002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00002 /* ContentView.swift */; };
+		A00003 /* AICoachView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00003 /* AICoachView.swift */; };
+		A00004 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00004 /* HomeView.swift */; };
+		A00005 /* HomeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00005 /* HomeViewModel.swift */; };
+		A00006 /* LeaderboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00006 /* LeaderboardView.swift */; };
+		A00007 /* LeaderboardViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00007 /* LeaderboardViewModel.swift */; };
+		A00008 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00008 /* OnboardingView.swift */; };
+		A00009 /* OnboardingViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00009 /* OnboardingViewModel.swift */; };
+		A00010 /* LogWorkoutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00010 /* LogWorkoutView.swift */; };
+		A00011 /* WorkoutsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00011 /* WorkoutsView.swift */; };
+		A00012 /* WorkoutsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00012 /* WorkoutsViewModel.swift */; };
+		A00013 /* Achievement.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00013 /* Achievement.swift */; };
+		A00014 /* Group.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00014 /* Group.swift */; };
+		A00015 /* User.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00015 /* User.swift */; };
+		A00016 /* Workout.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00016 /* Workout.swift */; };
+		A00017 /* DesignTokens.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00017 /* DesignTokens.swift */; };
+		A00018 /* APIService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00018 /* APIService.swift */; };
+		A00019 /* AchievementEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00019 /* AchievementEngine.swift */; };
+		A00020 /* AuthService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00020 /* AuthService.swift */; };
+		A00021 /* DateUtilities.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00021 /* DateUtilities.swift */; };
+		A00022 /* PurchaseService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00022 /* PurchaseService.swift */; };
+		A00023 /* StorageService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00023 /* StorageService.swift */; };
+		A00024 /* SupabaseClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00024 /* SupabaseClient.swift */; };
+		A00025 /* AchievementBadgeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00025 /* AchievementBadgeView.swift */; };
+		A00026 /* ProgressCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00026 /* ProgressCard.swift */; };
+		A00027 /* StatsCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00027 /* StatsCard.swift */; };
+		A00028 /* AvatarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00028 /* AvatarView.swift */; };
+		A00029 /* CustomSegmentedControl.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00029 /* CustomSegmentedControl.swift */; };
+		B00001 /* DateUtilitiesTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = T00001 /* DateUtilitiesTests.swift */; };
+		B00002 /* AchievementEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = T00002 /* AchievementEngineTests.swift */; };
 /* End PBXBuildFile section */
 
+/* Begin PBXContainerItemProxy section */
+		C00001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = PROJECT /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = TARGET1;
+			remoteInfo = ACTV;
+		};
+/* End PBXContainerItemProxy section */
+
 /* Begin PBXFileReference section */
-		ACTV.app = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ACTV.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		APP /* ACTV.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ACTV.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		TESTAPP /* ACTVTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ACTVTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F00001 /* ACTVApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ACTVApp.swift; sourceTree = "<group>"; };
+		F00002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		F00003 /* AICoachView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AICoachView.swift; sourceTree = "<group>"; };
+		F00004 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		F00005 /* HomeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewModel.swift; sourceTree = "<group>"; };
+		F00006 /* LeaderboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LeaderboardView.swift; sourceTree = "<group>"; };
+		F00007 /* LeaderboardViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LeaderboardViewModel.swift; sourceTree = "<group>"; };
+		F00008 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		F00009 /* OnboardingViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingViewModel.swift; sourceTree = "<group>"; };
+		F00010 /* LogWorkoutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogWorkoutView.swift; sourceTree = "<group>"; };
+		F00011 /* WorkoutsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutsView.swift; sourceTree = "<group>"; };
+		F00012 /* WorkoutsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutsViewModel.swift; sourceTree = "<group>"; };
+		F00013 /* Achievement.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Achievement.swift; sourceTree = "<group>"; };
+		F00014 /* Group.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Group.swift; sourceTree = "<group>"; };
+		F00015 /* User.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = User.swift; sourceTree = "<group>"; };
+		F00016 /* Workout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Workout.swift; sourceTree = "<group>"; };
+		F00017 /* DesignTokens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignTokens.swift; sourceTree = "<group>"; };
+		F00018 /* APIService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIService.swift; sourceTree = "<group>"; };
+		F00019 /* AchievementEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AchievementEngine.swift; sourceTree = "<group>"; };
+		F00020 /* AuthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthService.swift; sourceTree = "<group>"; };
+		F00021 /* DateUtilities.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DateUtilities.swift; sourceTree = "<group>"; };
+		F00022 /* PurchaseService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PurchaseService.swift; sourceTree = "<group>"; };
+		F00023 /* StorageService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StorageService.swift; sourceTree = "<group>"; };
+		F00024 /* SupabaseClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SupabaseClient.swift; sourceTree = "<group>"; };
+		F00025 /* AchievementBadgeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AchievementBadgeView.swift; sourceTree = "<group>"; };
+		F00026 /* ProgressCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgressCard.swift; sourceTree = "<group>"; };
+		F00027 /* StatsCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatsCard.swift; sourceTree = "<group>"; };
+		F00028 /* AvatarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AvatarView.swift; sourceTree = "<group>"; };
+		F00029 /* CustomSegmentedControl.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomSegmentedControl.swift; sourceTree = "<group>"; };
+		F00030 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		T00001 /* DateUtilitiesTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DateUtilitiesTests.swift; sourceTree = "<group>"; };
+		T00002 /* AchievementEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AchievementEngineTests.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
+/* Begin PBXFrameworksBuildPhase section */
+		FRAMEWORKS1 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FRAMEWORKS2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
 /* Begin PBXGroup section */
-		MainGroup = {
+		MAINGROUP = {
 			isa = PBXGroup;
 			children = (
-				ACTV,
-				Products,
+				ACTVGROUP /* ACTV */,
+				PRODUCTS /* Products */,
 			);
 			sourceTree = "<group>";
 		};
-		Products = {
+		PRODUCTS /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				ACTV.app,
+				APP /* ACTV.app */,
+				TESTAPP /* ACTVTests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
 		};
-		ACTV = {
+		ACTVGROUP /* ACTV */ = {
 			isa = PBXGroup;
 			children = (
+				APPGROUP /* App */,
+				FEATURESGROUP /* Features */,
+				MODELSGROUP /* Models */,
+				SERVICESGROUP /* Services */,
+				UIGROUP /* UIComponents */,
+				RESOURCESGROUP /* Resources */,
+				TESTSGROUP /* Tests */,
 			);
 			path = ACTV;
+			sourceTree = "<group>";
+		};
+		APPGROUP /* App */ = {
+			isa = PBXGroup;
+			children = (
+				F00001 /* ACTVApp.swift */,
+				F00002 /* ContentView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		FEATURESGROUP /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				AICOACHGROUP /* AICoach */,
+				HOMEGROUP /* Home */,
+				LEADERBOARDGROUP /* Leaderboard */,
+				ONBOARDINGGROUP /* Onboarding */,
+				WORKOUTSGROUP /* Workouts */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		AICOACHGROUP /* AICoach */ = {
+			isa = PBXGroup;
+			children = (
+				F00003 /* AICoachView.swift */,
+			);
+			path = AICoach;
+			sourceTree = "<group>";
+		};
+		HOMEGROUP /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				F00004 /* HomeView.swift */,
+				F00005 /* HomeViewModel.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		LEADERBOARDGROUP /* Leaderboard */ = {
+			isa = PBXGroup;
+			children = (
+				F00006 /* LeaderboardView.swift */,
+				F00007 /* LeaderboardViewModel.swift */,
+			);
+			path = Leaderboard;
+			sourceTree = "<group>";
+		};
+		ONBOARDINGGROUP /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				F00008 /* OnboardingView.swift */,
+				F00009 /* OnboardingViewModel.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		WORKOUTSGROUP /* Workouts */ = {
+			isa = PBXGroup;
+			children = (
+				F00010 /* LogWorkoutView.swift */,
+				F00011 /* WorkoutsView.swift */,
+				F00012 /* WorkoutsViewModel.swift */,
+			);
+			path = Workouts;
+			sourceTree = "<group>";
+		};
+		MODELSGROUP /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				F00013 /* Achievement.swift */,
+				F00014 /* Group.swift */,
+				F00015 /* User.swift */,
+				F00016 /* Workout.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		SERVICESGROUP /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				F00018 /* APIService.swift */,
+				F00019 /* AchievementEngine.swift */,
+				F00020 /* AuthService.swift */,
+				F00021 /* DateUtilities.swift */,
+				F00022 /* PurchaseService.swift */,
+				F00023 /* StorageService.swift */,
+				F00024 /* SupabaseClient.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		UIGROUP /* UIComponents */ = {
+			isa = PBXGroup;
+			children = (
+				BADGESGROUP /* Badges */,
+				CARDSGROUP /* Cards */,
+				COMMONGROUP /* Common */,
+			);
+			path = UIComponents;
+			sourceTree = "<group>";
+		};
+		BADGESGROUP /* Badges */ = {
+			isa = PBXGroup;
+			children = (
+				F00025 /* AchievementBadgeView.swift */,
+			);
+			path = Badges;
+			sourceTree = "<group>";
+		};
+		CARDSGROUP /* Cards */ = {
+			isa = PBXGroup;
+			children = (
+				F00026 /* ProgressCard.swift */,
+				F00027 /* StatsCard.swift */,
+			);
+			path = Cards;
+			sourceTree = "<group>";
+		};
+		COMMONGROUP /* Common */ = {
+			isa = PBXGroup;
+			children = (
+				F00028 /* AvatarView.swift */,
+				F00029 /* CustomSegmentedControl.swift */,
+			);
+			path = Common;
+			sourceTree = "<group>";
+		};
+		RESOURCESGROUP /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				F00017 /* DesignTokens.swift */,
+				F00030 /* Info.plist */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		TESTSGROUP /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				T00001 /* DateUtilitiesTests.swift */,
+				T00002 /* AchievementEngineTests.swift */,
+			);
+			path = Tests;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		ACTV = {
+		TARGET1 /* ACTV */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = ACTVConfigList;
+			buildConfigurationList = CONFIGLIST1 /* Build configuration list for PBXNativeTarget "ACTV" */;
 			buildPhases = (
-				Sources,
-				Resources,
+				SOURCES1 /* Sources */,
+				FRAMEWORKS1 /* Frameworks */,
+				RESOURCES1 /* Resources */,
 			);
 			buildRules = (
 			);
@@ -55,20 +298,47 @@
 			);
 			name = ACTV;
 			productName = ACTV;
-			productReference = ACTV.app;
+			productReference = APP /* ACTV.app */;
 			productType = "com.apple.product-type.application";
+		};
+		TARGET2 /* ACTVTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CONFIGLIST2 /* Build configuration list for PBXNativeTarget "ACTVTests" */;
+			buildPhases = (
+				SOURCES2 /* Sources */,
+				FRAMEWORKS2 /* Frameworks */,
+				RESOURCES2 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DEPENDENCY1 /* PBXTargetDependency */,
+			);
+			name = ACTVTests;
+			productName = ACTVTests;
+			productReference = TESTAPP /* ACTVTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
 		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		Project = {
+		PROJECT /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
 				LastSwiftUpdateCheck = 1500;
 				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					TARGET1 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					TARGET2 = {
+						CreatedOnToolsVersion = 15.0;
+						TestTargetID = TARGET1;
+					};
+				};
 			};
-			buildConfigurationList = ProjectConfigList;
+			buildConfigurationList = PROJECTCONFIGLIST /* Build configuration list for PBXProject "ACTV" */;
 			compatibilityVersion = "Xcode 14.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
@@ -76,23 +346,95 @@
 				en,
 				Base,
 			);
-			mainGroup = MainGroup;
-			productRefGroup = Products;
+			mainGroup = MAINGROUP;
+			productRefGroup = PRODUCTS /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				ACTV,
+				TARGET1 /* ACTV */,
+				TARGET2 /* ACTVTests */,
 			);
 		};
 /* End PBXProject section */
 
+/* Begin PBXResourcesBuildPhase section */
+		RESOURCES1 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		RESOURCES2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		SOURCES1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A00001 /* ACTVApp.swift in Sources */,
+				A00002 /* ContentView.swift in Sources */,
+				A00003 /* AICoachView.swift in Sources */,
+				A00004 /* HomeView.swift in Sources */,
+				A00005 /* HomeViewModel.swift in Sources */,
+				A00006 /* LeaderboardView.swift in Sources */,
+				A00007 /* LeaderboardViewModel.swift in Sources */,
+				A00008 /* OnboardingView.swift in Sources */,
+				A00009 /* OnboardingViewModel.swift in Sources */,
+				A00010 /* LogWorkoutView.swift in Sources */,
+				A00011 /* WorkoutsView.swift in Sources */,
+				A00012 /* WorkoutsViewModel.swift in Sources */,
+				A00013 /* Achievement.swift in Sources */,
+				A00014 /* Group.swift in Sources */,
+				A00015 /* User.swift in Sources */,
+				A00016 /* Workout.swift in Sources */,
+				A00017 /* DesignTokens.swift in Sources */,
+				A00018 /* APIService.swift in Sources */,
+				A00019 /* AchievementEngine.swift in Sources */,
+				A00020 /* AuthService.swift in Sources */,
+				A00021 /* DateUtilities.swift in Sources */,
+				A00022 /* PurchaseService.swift in Sources */,
+				A00023 /* StorageService.swift in Sources */,
+				A00024 /* SupabaseClient.swift in Sources */,
+				A00025 /* AchievementBadgeView.swift in Sources */,
+				A00026 /* ProgressCard.swift in Sources */,
+				A00027 /* StatsCard.swift in Sources */,
+				A00028 /* AvatarView.swift in Sources */,
+				A00029 /* CustomSegmentedControl.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		SOURCES2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B00001 /* DateUtilitiesTests.swift in Sources */,
+				B00002 /* AchievementEngineTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		DEPENDENCY1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = TARGET1 /* ACTV */;
+			targetProxy = C00001 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
 /* Begin XCBuildConfiguration section */
-		Debug = {
+		DEBUG /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
@@ -121,14 +463,10 @@
 				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
-				CODE_SIGN_STYLE = Automatic;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 1;
 				DEBUG_INFORMATION_FORMAT = dwarf;
-				DEVELOPMENT_TEAM = "";
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu11;
 				GCC_DYNAMIC_NO_PIC = NO;
 				GCC_NO_COMMON_BLOCKS = YES;
@@ -143,38 +481,20 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = ACTV/Resources/Info.plist;
-				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
-				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
-				MARKETING_VERSION = 1.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
-				PRODUCT_BUNDLE_IDENTIFIER = com.actv.app;
-				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
 		};
-		Release = {
+		RELEASE /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
@@ -203,14 +523,10 @@
 				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
-				CODE_SIGN_STYLE = Automatic;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 1;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
-				DEVELOPMENT_TEAM = "";
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu11;
 				GCC_NO_COMMON_BLOCKS = YES;
 				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
@@ -219,54 +535,143 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		APPDEBUG /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = ACTV/Resources/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
-				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				MTL_ENABLE_DEBUG_INFO = NO;
-				MTL_FAST_MATH = YES;
 				PRODUCT_BUNDLE_IDENTIFIER = com.actv.app;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SDKROOT = iphoneos;
-				SWIFT_COMPILATION_MODE = wholemodule;
-				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				VALIDATE_PRODUCT = YES;
+			};
+			name = Debug;
+		};
+		APPRELEASE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ACTV/Resources/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.actv.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		TESTDEBUG /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.actv.app.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ACTV.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ACTV";
+			};
+			name = Debug;
+		};
+		TESTRELEASE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.actv.app.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ACTV.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ACTV";
 			};
 			name = Release;
 		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		ProjectConfigList = {
+		PROJECTCONFIGLIST /* Build configuration list for PBXProject "ACTV" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				Debug,
-				Release,
+				DEBUG /* Debug */,
+				RELEASE /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		ACTVConfigList = {
+		CONFIGLIST1 /* Build configuration list for PBXNativeTarget "ACTV" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				Debug,
-				Release,
+				APPDEBUG /* Debug */,
+				APPRELEASE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CONFIGLIST2 /* Build configuration list for PBXNativeTarget "ACTVTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				TESTDEBUG /* Debug */,
+				TESTRELEASE /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
 	};
-	rootObject = Project;
+	rootObject = PROJECT /* Project object */;
 }
